@@ -1,0 +1,70 @@
+:root {
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-placeholder {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at top right, #dbeafe 0, transparent 35%),
+    #f5f7fb;
+}
+
+.app-placeholder__content {
+  width: min(100%, 680px);
+  padding: 48px;
+  border: 1px solid #e5eaf3;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 20px 50px rgb(27 39 69 / 10%);
+}
+
+.app-placeholder__eyebrow {
+  margin: 0 0 12px;
+  color: #4f46e5;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.1;
+}
+
+.app-placeholder__content > p:last-child {
+  margin: 16px 0 0;
+  color: #64748b;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
